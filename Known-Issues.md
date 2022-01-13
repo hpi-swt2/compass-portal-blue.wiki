@@ -2,7 +2,9 @@
 
 The setup doesn't work with node version `v17.2.0`. A working version is `v10.19.0`
 
-# Javascript Packages won't recompile
+# Webpacker::Manifest::MissingEntryError
+
+Aka "Javascript Packages won't recompile"
 
 1. Run `bundle exec rails webpacker:clobber` to clear the cache of old packages
 2. Run `rails s` to recompile them and it should work
