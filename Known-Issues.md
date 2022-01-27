@@ -12,4 +12,5 @@ Aka "Javascript Packages won't recompile"
 However, if it doesn't work and gives you an error with webpack.yml, you should do following:
 
 1. Check node version and maybe switch it (e.g. `nvm use v16.13.1`)
-2. Run `rails s`
+2. Maybe also run `yarn install`.
+3. Run `rails s`
