@@ -21,10 +21,11 @@
 ![tagging example](https://wiki.openstreetmap.org/w/images/6/63/Indoor2.0_elements.svg)
 
 # Additional Information
+* the language seems to affect the export of the geojson. JOSM should therefore be set to English preferably.
 * [simple indoor tagging](https://wiki.openstreetmap.org/wiki/Simple_Indoor_Tagging) schema
 * we have not yet decided on how to model doors, stairs and so on
 * under edit you can find angle snapping option that can be useful for creating rooms with right angles
-* to finish the interaction of the draw tool select another tool
+* to finish the interaction of the draw tool select another tool, press escape or click on an existing drawn point
 * https://2020.foss4g-oceania.org/hubs/perth/assets/presos/Nimalika%20Fernando%20-%20Let%27s%20map%20indoors:%20starting%20indoor%20mapping%20with%20OSM.pdf
 * [https://www.youtube.com/watch?v=Q4Fyd5DQZpA](https://www.youtube.com/watch?v=Q4Fyd5DQZpA)
 
